@@ -1,0 +1,88 @@
+{
+  "id": "5be8e43f-6fa2-4bab-98b6-0a35b5ae3fa3",
+  "metadata": {
+    "name": "Noliful!",
+    "brand": "Quirky",
+    "author": "VO1D",
+    "category": "keyboard",
+    "supportsKeyUp": true
+  },
+  "license": {
+    "type": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org"
+  },
+  "sounds": {
+    "default": {
+      "down": ["NolifulStunned1a.wav"], 
+      "up": ["NolifulStunned1b.wav"]
+    },
+    "enter": {
+      "down": ["NolifulRepurposing.wav"],
+      "up": []
+    },
+    "capsLock": {
+      "down": ["NolifulPlacement.wav"],
+      "up": []
+    },
+    "del": {
+      "down": ["Repurpose.wav"],
+      "up": []
+    },
+    "tab": {
+      "down": ["NolifulKill.wav"],
+      "up": []
+    },
+    "esc": {
+      "down": ["NolifulKill.wav"],
+      "up": []
+    },
+    "space": {
+      "down": ["NolifulSwingHit.wav"],
+      "up": []
+    },
+    "shiftLeft": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "shiftRight": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "command": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "optionRight": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "optionLeft": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "fn": {
+      "down": ["NolifulPlacement.wav"],
+      "up": []
+    },
+    "ctrlLeft": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "arrUp": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "arrDown": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "arrLeft": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    },
+    "arrRight": {
+      "down": ["NolifulStunned2.wav"],
+      "up": []
+    }
+  }
+}
